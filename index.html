@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Revelar — Oficina de Fotografia Analógica</title>
+    <meta name="description"
+        content="Aprenda a fotografar e revelar filme em casa. Uma oficina online, ao vivo, para quem quer sentir o cheiro do fixador.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="src/css/style.css">
+</head>
+
+<body>
+
+
+    <div class="filmstrip" aria-hidden="true"></div>
+
+    <header class="site-header">
+        <div class="container header-row">
+            <div class="brand">
+                <span class="brand-mark">REVELAR</span>
+                <span class="brand-sub">oficina de fotografia analógica</span>
+            </div>
+            <nav class="site-nav">
+                <a href="#sobre">A oficina</a>
+                <a href="#exposicao">O rolo</a>
+                <a href="#inscricao">Inscrição</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+
+        <section class="hero">
+            <div class="container hero-grid">
+                <div class="hero-text">
+                    <p class="frame-tag">FRAME 01 — ABERTURA</p>
+                    <h1>Antes da foto existir na tela,<br> ela existe no escuro.</h1>
+                    <p class="hero-slogan">Uma oficina ao vivo, 100% online, para aprender a fotografar em filme
+                        e revelar seus próprios negativos em casa — do clique ao varal.</p>
+                    <div class="hero-actions">
+                        <button id="cta-inscrever" class="btn btn-primary">Inscreva-se na turma</button>
+                        <a href="#sobre" class="btn btn-ghost">Ver o programa</a>
+                    </div>
+                    <p class="hero-meta">35mm · f/8 · 1/125 — próxima turma em 3 encontros ao vivo</p>
+                </div>
+                <div class="hero-visual" aria-hidden="true">
+                    <div class="contact-sheet">
+                        <span class="frame f1"></span>
+                        <span class="frame f2"></span>
+                        <span class="frame f3"></span>
+                        <span class="frame f4"></span>
+                        <span class="frame f5"></span>
+                        <span class="frame f6"></span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="sobre" class="section section-dark">
+            <div class="container">
+                <p class="frame-tag">FRAME 02 — O ROLO</p>
+                <h2>O que cabe em 3 encontros</h2>
+                <div class="cards">
+                    <article class="card">
+                        <span class="card-num">01</span>
+                        <h3>Câmera e luz</h3>
+                        <p>Como funciona uma câmera mecânica, leitura de luz sem fotômetro
+                            e a escolha do filme certo para cada cena.</p>
+                    </article>
+                    <article class="card">
+                        <span class="card-num">02</span>
+                        <h3>O clique com intenção</h3>
+                        <p>Composição, exposição manual e o hábito de pensar antes de disparar —
+                            você tem só 36 chances por rolo.</p>
+                    </article>
+                    <article class="card">
+                        <span class="card-num">03</span>
+                        <h3>Revelação caseira</h3>
+                        <p>Monte um mini laboratório na sua cozinha e revele seu primeiro
+                            rolo em preto e branco, do tanque ao varal.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="inscricao" class="section">
+            <div class="container form-grid">
+                <div class="form-intro">
+                    <p class="frame-tag">FRAME 03 — REVELAÇÃO</p>
+                    <h2>Garanta sua vaga</h2>
+                    <p>Preencha os dados abaixo. Turmas são pequenas — poucas vagas por rolo,
+                        digo, por turma. Informe seu CEP e o endereço é preenchido sozinho.</p>
+                </div>
+
+                <form id="form-inscricao" class="card form-card" novalidate>
+                    <div class="field">
+                        <label for="nome">Nome</label>
+                        <input type="text" id="nome" name="nome" placeholder="Seu nome completo" required>
+                    </div>
+
+                    <div class="field">
+                        <label for="email">E-mail</label>
+                        <input type="email" id="email" name="email" placeholder="voce@email.com" required>
+                    </div>
+
+                    <div class="field-row">
+                        <div class="field field-cep">
+                            <label for="cep">CEP</label>
+                            <input type="text" id="cep" name="cep" placeholder="00000-000" inputmode="numeric"
+                                maxlength="9">
+                            <span id="cep-status" class="field-hint" aria-live="polite"></span>
+                        </div>
+                        <div class="field field-grow">
+                            <label for="endereco">Endereço</label>
+                            <input type="text" id="endereco" name="endereco" placeholder="Preenchido automaticamente"
+                                readonly>
+                        </div>
+                    </div>
+
+                    <div class="field-row">
+                        <div class="field field-grow">
+                            <label for="cidade">Cidade</label>
+                            <input type="text" id="cidade" name="cidade" placeholder="—" readonly>
+                        </div>
+                        <div class="field field-grow">
+                            <label for="estado">Estado</label>
+                            <input type="text" id="estado" name="estado" placeholder="—" readonly>
+                        </div>
+                    </div>
+
+                    <div class="field">
+                        <label for="mensagem">Mensagem <span class="opt">(opcional)</span></label>
+                        <textarea id="mensagem" name="mensagem" rows="3"
+                            placeholder="Já usou filme antes? Tem câmera em casa?"></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-block">Revelar minha inscrição</button>
+
+                    <p id="form-feedback" class="form-feedback" role="status" aria-live="polite"></p>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-row">
+            <span class="brand-mark small">REVELAR</span>
+            <p>Oficina de Fotografia Analógica · turmas online ao vivo</p>
+        </div>
+    </footer>
+
+
+    <div class="filmstrip" aria-hidden="true"></div>
+
+    <script src="src/js/script.js"></script>
+</body>
+
+</html>
